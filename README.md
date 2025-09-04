@@ -1264,5 +1264,3 @@ git tag -l
 ```
 
 ---
-
-**Desenvolvido com ❤️ usando Spring Boot 3.5.5, Java 21 e HTTP/3**
