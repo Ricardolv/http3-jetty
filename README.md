@@ -2,6 +2,23 @@
 
 This is a minimal Spring Boot 3.5.5 application with Java 21, configured to support **HTTP/3** natively using the Jetty server. The application exposes a simple REST endpoint (`/hello`) and is configured to run over HTTPS with HTTP/3 on port 8443.
 
+## 📦 Repositório
+
+**GitHub**: [https://github.com/Ricardolv/http3-jetty](https://github.com/Ricardolv/http3-jetty)
+
+### Clonagem do Projeto
+
+```bash
+# Clone o repositório
+git clone git@github.com:Ricardolv/http3-jetty.git
+
+# Ou via HTTPS
+git clone https://github.com/Ricardolv/http3-jetty.git
+
+# Navegue para o diretório
+cd http3-jetty
+```
+
 ## Objective
 Demonstrate how to configure a Spring Boot application to support HTTP/3 natively, using Jetty as the embedded server, with TLS 1.3 and a self-signed certificate for testing.
 
@@ -1180,3 +1197,72 @@ watch -n 5 './load-test/oauth2_load_test.sh --get-token-only'
 ```
 
 Esta implementação OAuth2 fornece uma base sólida para autenticação e autorização em aplicações HTTP/3, com ferramentas completas para desenvolvimento, teste e monitoramento.
+
+## 🔄 Controle de Versão
+
+### Estrutura de Commits
+
+O projeto segue uma estrutura organizada de commits por camadas:
+
+- **feat**: Aplicação Spring Boot HTTP/3 com Jetty
+- **test**: Ferramentas de teste de carga e monitoramento
+- **docs**: Documentação e guias de uso
+- **ci**: Configurações de CI/CD e Docker
+
+### Histórico de Desenvolvimento
+
+```bash
+# Visualizar histórico de commits
+git log --oneline --graph
+
+# Ver mudanças por arquivo
+git log --stat
+
+# Verificar branches
+git branch -a
+```
+
+### Contribuição
+
+1. **Fork** o repositório
+2. Crie uma **branch** para sua feature (`git checkout -b feature/nova-funcionalidade`)
+3. **Commit** suas mudanças (`git commit -m 'feat: adiciona nova funcionalidade'`)
+4. **Push** para a branch (`git push origin feature/nova-funcionalidade`)
+5. Abra um **Pull Request**
+
+### Padrões de Commit
+
+Seguimos o padrão [Conventional Commits](https://www.conventionalcommits.org/):
+
+- `feat:` Nova funcionalidade
+- `fix:` Correção de bug
+- `docs:` Documentação
+- `test:` Testes
+- `refactor:` Refatoração
+- `perf:` Melhoria de performance
+- `ci:` CI/CD
+
+### Versionamento
+
+O projeto usa [Semantic Versioning](https://semver.org/):
+
+- **MAJOR**: Mudanças incompatíveis na API
+- **MINOR**: Funcionalidades compatíveis
+- **PATCH**: Correções de bugs
+
+### Tags e Releases
+
+```bash
+# Criar tag de versão
+git tag -a v1.0.0 -m "Release v1.0.0: HTTP/3 Spring Boot Application"
+
+# Push tags
+git push origin --tags
+
+# Listar tags
+git tag -l
+```
+
+---
+
+**Desenvolvido com ❤️ usando Spring Boot 3.5.5, Java 21 e HTTP/3**
